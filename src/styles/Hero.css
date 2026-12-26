@@ -1,0 +1,100 @@
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: calc(100dvh - 97px);
+  background-color: var(--background-color);
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  padding: 40px 8%;
+  color: var(--text-color);
+}
+
+.hero-label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(32px, 4vw, 58px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  letter-spacing: -1.5px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  max-width: 400px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background-color: #0b1d36;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+/* Light mode button hover */
+.hero-btn:hover {
+  background-color: #29466b;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark mode button */
+[data-theme="dark"] .hero-btn {
+  background-color: #ffffff;
+  color: #0b1d36;
+}
+
+/* Dark mode button hover */
+[data-theme="dark"] .hero-btn:hover {
+  background-color: #a8c7ed;
+  color: #0b1d36;
+  transform: translateY(-3px);
+}
+.hero-image {
+  position: relative;
+  overflow: hidden;
+}
+
+
+.hero-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+
+
+@media (max-width: 768px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .hero-content {
+    padding: 45px 25px;
+  }
+
+  .hero-image {
+    height: 420px;
+  }
+}
