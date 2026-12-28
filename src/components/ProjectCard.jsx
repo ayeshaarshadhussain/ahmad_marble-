@@ -18,26 +18,23 @@ function ProjectCard({ project, index, onSelect }) {
         onClick={() => onSelect(project)}
         aria-label={`View ${project.title}`}
       >
+        
         {project.type === "video" ? (
-          <video
-            src={project.video}
-            muted
-            playsInline
-            preload="metadata"
-          />
-        ) : (
-          <img
-            src={project.image}
-            alt={project.title}
-            loading="lazy"
-          />
-        )}
+  <div className="video-preview">
+    <div className="video-preview-icon">
+      <Play size={30} fill="currentColor" />
+    </div>
 
-        {project.type === "video" && (
-          <div className="video-play-icon">
-            <Play size={30} fill="currentColor" />
-          </div>
-        )}
+    <h4>Watch Project Video</h4>
+    <p>Click to play</p>
+  </div>
+) : (
+  <img
+    src={project.image}
+    alt={project.title}
+    loading="lazy"
+  />
+)}
 
         <div className="project-overlay">
           <div className="project-info">

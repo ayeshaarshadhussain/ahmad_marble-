@@ -76,6 +76,7 @@ function OurWork() {
     src={selectedProject.video}
     controls
     autoPlay
+    muted
     playsInline
     className="lightbox-video"
   />
